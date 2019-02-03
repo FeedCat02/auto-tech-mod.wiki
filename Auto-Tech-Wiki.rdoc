@@ -1,4 +1,5 @@
 *Heat Furnace*
+
 -Heats up using the heat system for the mod
 -When it is at a 100C it is allowed to smelt the item if there is fuel
 -As the furnace heats up it smelts items faster up to a max bonus of 5 times
