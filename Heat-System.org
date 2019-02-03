@@ -1,0 +1,13 @@
+*Heat System*
+
+-Every block using the heat system will contribute to the heat (every min the random heat changes)
+
+-Biome status, height of the block, exposure to rain contributes to the heat
+
+-Surrounding blocks will contribute heat to adjacent blocks
+
+-Surrounding blocks may melt/freeze into a different block over time
+
+-Calculations: Random heat = ((Random (0-1))-0.5)*10, Biome heat = (16*Minecraft's temperature system)+random heat [if current heat of the block in heat system > biome temp then total heat change reduced by 0.01, if current heat of the block in heat system < biome temp then total heat change increase by 0.01], total heat change reduced by 0.1 if the block is exposed to rain, total heat change increased/decreased depending of the adjacent blocks
+
+-Config: Which blocks affect heat, chance the block melts/freezes, how long it takes before it tries to melt/freeze the block
